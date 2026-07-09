@@ -42,7 +42,7 @@
 
             <state name="selectedinactive">
                 <textarea name="rectypestatus">
-                    <area>30,100%-45,50%-10,42</area>
+                    <area>30,100%-40,50%-10,35</area>
                     <align>left,bottom</align>
                     <font>myverysmallpurple</font>
                     <font state="running">myverysmallgreen</font>
@@ -51,7 +51,6 @@
                     <font state="normal">myverysmallblue</font>
                     <font state="warning">myverysmallorange</font>
                 </textarea>
-
                 <textarea name="card" depends="!inputname">
                     <area>0,6,195,45</area>
                     <font>mysmallgrey</font>
@@ -63,6 +62,7 @@
                     <align>hcenter</align>
                     <template>(%1)</template>
                 </textarea>
+
                 <textarea name="inputname">
                     <area>0,6,195,45</area>
                     <font>mysmallgrey</font>

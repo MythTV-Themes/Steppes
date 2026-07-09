@@ -28,6 +28,12 @@
  Book(6 7 8 9 10 11 12 14 16 18 20 22 24 26 28 36 48 72)
 -->
 
+    <!-- Invisible -->
+    <fontdef name="mynull" face="CartoGothic Std">
+        <color>#000000</color>
+        <pixelsize>1</pixelsize>
+    </fontdef>
+
     <!--  Sans  -->
     <!-- Small -->
     <fontdef name="mysmall" face="CartoGothic Std">
@@ -2526,15 +2532,15 @@
                 </textarea>
 
                 <textarea name="filesize_str">
-                    <area>100%-155,100%-43,-15,45</area>
+                    <area>100%-155,100%-43,-15,35</area>
                     <font>myverysmalllabel</font>
-                    <align>right,vcenter</align>
+                    <align>right,bottom</align>
                 </textarea>
 
                 <textarea name="seasonepisode">
-                    <area>15,100%-43,115,42</area>
+                    <area>15,100%-40,115,35</area>
                     <font>myverysmalllabel</font>
-                    <align>center</align>
+                    <align>hcenter,bottom</align>
                 </textarea>
 
                 <textarea name="stars" from="seasonepisode"
@@ -2619,6 +2625,17 @@
                     <align>center</align>
                     <font>myverysmallsub</font>
                     <template>%Part |PARTNUMBER| of %%PARTTOTAL%</template>
+                </textarea>
+
+                <textarea name="inputname">
+                    <area>975,100%-36,200,34</area>
+                    <align>center</align>
+                    <font state="running">myverysmallgreen</font>
+                    <font state="error">myverysmallred</font>
+                    <font state="disabled">mynull</font>
+                    <font state="normal">mynull</font>
+                    <font state="warning">myverysmallorange</font>
+                    <align>hcenter</align>
                 </textarea>
 
             </state>
