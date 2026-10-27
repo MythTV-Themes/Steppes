@@ -1887,7 +1887,7 @@
         <layout>horizontal</layout>
         <focusorder>2</focusorder>
 
-        <area>560,40,-25,60</area>
+        <area>560,40,-25,64</area>
         <buttonarea>25,0,-25,100%</buttonarea>
 
         <statetype name="buttonitem">
@@ -1911,7 +1911,6 @@
                     <textarea name="buttontext">
                         <area>15,2,-15,-2</area>
                         <minsize>30,100%</minsize>
-                        <extraleading>4</extraleading>
                         <align>center</align>
                         <cutdown>yes</cutdown>
                         <font>mysmallsemibold</font>
@@ -2317,14 +2316,12 @@
             </shape>
             <shape name="highlightleft">
                 <area>0,15,7,-15</area>
-                <minsize shrink="short">100%,60</minsize>
                 <type>ellipse</type>
                 <fill color="#B03090" alpha="255" />
                 <line color="#00FFFF" width="1" alpha="255" />
             </shape>
             <shape name="highlightright">
                 <area>100%-6,15,7,-15</area>
-                <minsize shrink="short">100%,60</minsize>
                 <type>ellipse</type>
                 <fill color="#B03090" alpha="255" />
                 <line color="#00FFFF" width="1" alpha="255" />
@@ -2388,26 +2385,18 @@
         </state>
     </statetype>
 
-    <group name="programStatsInactive">
+    <group name="programStats">
         <area>0,0,100%,100%</area>
 
         <textarea name="timedate">
-            <area>0,0,0,0</area>
-        </textarea>
-
-        <textarea name="timedate">
-            <area>0,0,500,45</area>
+            <area>0,0,500,43</area>
             <align>left,vcenter</align>
             <font>mysmallnarrowlabel</font>
             <cutdown>no</cutdown>
         </textarea>
 
         <textarea name="originalairdate">
-            <area>0,0,0,0</area>
-        </textarea>
-
-        <textarea name="originalairdate">
-            <area>465,0,230,45</area>
+            <area>465,0,230,43</area>
             <align>center</align>
             <font>mysmallnarrowlabel</font>
             <template>(%1)</template>
@@ -2415,27 +2404,25 @@
         </textarea>
 
         <textarea name="year" depends="!originalairdate">
-            <area>465,0,230,45</area>
+            <area>465,0,230,43</area>
             <align>center</align>
             <font>mysmallnarrowlabel</font>
             <template>(%1)</template>
         </textarea>
 
         <textarea name="lenmins">
-            <area>670,0,180,45</area>
+            <area>670,0,180,43</area>
             <align>right,vcenter</align>
             <font>mysmallnarrowlabel</font>
             <template>%1</template>
         </textarea>
 
         <textarea name="channel">
-            <area>700,0,-15,45</area>
+            <area>700,0,-15,43</area>
             <font>mysmallnarrowlabel</font>
             <align>right,vcenter</align>
         </textarea>
     </group>
-
-    <group name="programStatsActive" from="programStatsInactive" />
 
     <buttonlist name="itemsList">
         <arrange>stack</arrange>
@@ -2476,6 +2463,7 @@
     <buttonlist name="episodeList" from="itemsList">
         <statetype name="buttonitem">
             <state name="inactive">
+                <area>0,0,100%,85</area>
 
                 <statetype name="playlist" from="selectedbox">
                     <position>14,10</position>
@@ -2513,19 +2501,19 @@
                     </state>
                 </statetype>
 
-                <group name="progstats" from="programStatsInactive">
-                    <area>175,4,100%,42</area>
+                <group name="progstats" from="programStats">
+                    <area>175,0,100%,42</area>
                 </group>
 
                 <textarea name="titlesubtitlefull" depends="titlesubtitlefull">
-                    <area>130,100%-40,-170,42</area>
+                    <area>130,100%-50,-170,41</area>
                     <align>left</align>
                     <font>mymediumlight</font>
                     <template>%SUBTITLE%%[font]myverysmallsub[/font]  [Part |PARTNUMBER|]%</template>
                 </textarea>
 
                 <textarea name="titlesubtitle" depends="!titlesubtitlefull">
-                    <area>130,100%-40,-170,42</area>
+                    <area>130,100%-50,-170,41</area>
                     <align>left</align>
                     <font>mymedium</font>
                     <template>%TITLE%% - [font]mymediumlight[/font]|SUBTITLE%%[font]myverysmallsub[/font]  [Part |PARTNUMBER|]%</template>
@@ -2538,9 +2526,11 @@
                 </textarea>
 
                 <textarea name="seasonepisode">
-                    <area>15,100%-40,115,35</area>
+                    <area>15,100%-50,115,41</area>
+                    <!-- leading = pixels: 34 - 28 * 1.5 -->
+                    <extraleading>9</extraleading>
                     <font>myverysmalllabel</font>
-                    <align>hcenter,bottom</align>
+                    <align>hcenter</align>
                 </textarea>
 
                 <textarea name="stars" from="seasonepisode"
@@ -2550,17 +2540,10 @@
 
             <state name="active" from="inactive">
                 <area>0,0,100%,85</area>
-                <group name="progstats" from="programStatsActive">
-                    <area>175,4,100%,42</area>
-                </group>
             </state>
 
             <state name="selectedinactive" from="inactive">
                 <area>0,0,100%,340</area>
-
-                <group name="progstats" from="programStatsInactive">
-                    <area>175,4,100%,42</area>
-                </group>
 
                 <textarea name="titlesubtitlefull">
                     <area>0,0,0,0</area>
@@ -2570,7 +2553,7 @@
                 </textarea>
 
                 <textarea name="title">
-                    <area>20,44,-15,48</area>
+                    <area>20,41,-15,51</area>
                     <align>left</align>
                     <font>mylargebold</font>
                     <cutdown>no</cutdown>
@@ -2578,7 +2561,7 @@
                 </textarea>
 
                 <textarea name="seasonepisode" depends="subtitle">
-                    <area>15,88,115,42</area>
+                    <area>15,88,115,46</area>
                     <align>center</align>
                 </textarea>
 
@@ -2587,7 +2570,7 @@
                 </textarea>
 
                 <textarea name="subtitle">
-                    <area>130,91,-15,42</area>
+                    <area>130,88,-15,46</area>
                     <align>left</align>
                     <font>mymediumlight</font>
                     <cutdown>no</cutdown>
@@ -2598,7 +2581,7 @@
                 </textarea>
 
                 <textarea name="description" depends="subtitle">
-                    <area>20,128,-20,-42</area>
+                    <area>20,134,-20,-42</area>
                     <align>left</align>
                     <font>mydesc</font>
                     <multiline>yes</multiline>
@@ -2642,12 +2625,7 @@
 
             <state name="selectedactive" from="selectedinactive">
                 <area>0,0,100%,340</area>
-
                 <statetype name="status" from="itemsSelectedState" />
-
-                <group name="progstats" from="programStatsActive">
-                    <area>175,4,100%,42</area>
-                </group>
 
                 <statetype name="jobstate">
                     <area>10,0,30,45</area>
@@ -2657,7 +2635,7 @@
                     <position>20,52</position>
                 </textarea>
                 <textarea name="subtitle">
-                    <position>60,90</position>
+                    <position>60,88</position>
                 </textarea>
             </state>
         </statetype>

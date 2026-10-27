@@ -8,23 +8,24 @@
     -->
     <window name="osd_debug">
         <fontdef name="small" face="CartoGothic Std">
-            <pixelsize>30</pixelsize>
+            <pixelsize>26</pixelsize>
             <color>#FFFFCC</color>
             <shadowoffset>1,1</shadowoffset>
             <shadowcolor>#000000</shadowcolor>
         </fontdef>
         <fontdef name="file" from="small">
+            <pixelsize>28</pixelsize>
             <color>#FFFFFF</color>
         </fontdef>
         <fontdef name="data" from="small">
             <color>#CCCCFF</color>
         </fontdef>
 
-        <area>50,50,-50,400</area>
+        <area>50,50,-50,450</area>
         <shape name="background">
             <area>0,0,100%,100%</area>
             <type>roundbox</type>
-            <fill color="#000000" alpha="148" />
+            <fill color="#000000" alpha="168" />
             <cornerradius>10</cornerradius>
         </shape>
 
@@ -37,146 +38,258 @@
 
         <textarea name="file">
             <font>file</font>
-            <area>5,5,300,55</area>
+            <area>5,5,175,50</area>
             <align>right,vcenter</align>
             <value>Filename :</value>
         </textarea>
         <textarea name="filename">
             <font>file</font>
-            <area>310,5,980,55</area>
+            <area>190,5,1600,50</area>
             <align>left,vcenter</align>
         </textarea>
 
         <group name="group1">
-            <area>5,60,360,250</area>
+            <area>5,60,445,380</area>
 
             <textarea name="storage">
                 <font>small</font>
-                <area>5,5,150,90</area>
+                <area>5,5,165,68</area>
                 <align>right,vcenter</align>
                 <multiline>yes</multiline>
-                <value>Storage to Buffer</value>
+                <value>Storage to Buffer :</value>
             </textarea>
             <textarea name="storagerate">
                 <font>data</font>
-                <area>170,5,260,90</area>
+                <area>180,5,260,68</area>
                 <align>left,vcenter</align>
-                <template>: %1</template>
+                <multiline>yes</multiline>
+                <template>%1</template>
             </textarea>
             <textarea name="decoder" from="storage">
-                <position>5,100</position>
-                <value>Buffer to Decoder</value>
+                <position>5,80</position>
+                <value>Buffer to Decoder :</value>
             </textarea>
             <textarea name="decoderrate" from="storagerate">
-                <position>170,100</position>
+                <position>180,80</position>
             </textarea>
             <textarea name="buffer" from="storage">
-                <position>5,195</position>
-                <value>Available Buffer</value>
+                <position>5,155</position>
+                <value>Available Buffer :</value>
             </textarea>
             <textarea name="bufferavail" from="storagerate">
-                <position>170,195</position>
-                <template>: %BUFFERAVAIL% of %BUFFERSIZE%Mb</template>
+                <position>180,155</position>
+                <template>%BUFFERAVAIL% of %BUFFERSIZE%Mb</template>
+            </textarea>
+            <textarea name="dispfmt_label" from="storage">
+                <position>5,230</position>
+                <value>Display Fmt :</value>
+            </textarea>
+            <textarea name="displayformat" from="storagerate">
+                <position>180,230</position>
+            </textarea>
+            <textarea name="displuma_label" from="storage">
+                <position>5,305</position>
+                <value>Display Luma :</value>
+            </textarea>
+            <textarea name="displayluma" from="storagerate">
+                <position>180,305</position>
             </textarea>
         </group>
 
         <group name="group2">
-            <area>430,60,410,250</area>
+            <area>440,60,440,380</area>
 
             <textarea name="fps">
                 <font>small</font>
-                <area>5,5,200,90</area>
+                <area>5,5,165,68</area>
                 <align>right,vcenter</align>
-                <value>FPS</value>
+                <multiline>yes</multiline>
+                <value>FPS :</value>
             </textarea>
             <textarea name="framerate">
                 <font>data</font>
-                <area>215,5,200,90</area>
+                <area>180,5,255,68</area>
                 <align>left,vcenter</align>
-                <template>: %1</template>
+                <multiline>yes</multiline>
+                <template>%1</template>
             </textarea>
             <textarea name="sync" from="fps">
-                <position>5,100</position>
-                <value>A/V Sync</value>
+                <position>5,80</position>
+                <value>A/V Sync :</value>
             </textarea>
             <textarea name="avsync" from="framerate">
-                <position>215,100</position>
-                <align>left,vcenter</align>
+                <position>180,80</position>
             </textarea>
             <textarea name="frames" from="fps">
-                <position>5,195</position>
-                <multiline>yes</multiline>
-                <value>Frames decoded /free</value>
+                <position>5,155</position>
+                <value>Frames dec/free :</value>
             </textarea>
             <textarea name="videoframes" from="framerate">
-                <position>215,195</position>
-                <align>left,vcenter</align>
+                <position>180,155</position>
+            </textarea>
+            <textarea name="matrix_label" from="fps">
+                <position>5,230</position>
+                <value>Color Matrix :</value>
+            </textarea>
+            <textarea name="colormatrix" from="framerate">
+                <position>180,230</position>
+            </textarea>
+            <textarea name="trc_label" from="fps">
+                <position>5,305</position>
+                <value>Transfer :</value>
+            </textarea>
+            <textarea name="colortransfer" from="framerate">
+                <position>180,305</position>
+                <template>%COLORDEPTH% %COLORTRANSFER%</template>
             </textarea>
         </group>
 
         <group name="group3">
-            <area>850,60,550,250</area>
+            <area>885,60,480,380</area>
 
-            <textarea name="cpuload">
+            <textarea name="video">
                 <font>small</font>
-                <area>5,195,200,90</area>
+                <area>5,5,165,68</area>
                 <align>right,vcenter</align>
-                <value>CPUs :</value>
+                <multiline>yes</multiline>
+                <value>Video :</value>
             </textarea>
-            <textarea name="load">
+            <textarea name="videowidth">
                 <font>data</font>
-                <area>215,195,330,90</area>
+                <area>180,5,295,68</area>
                 <align>left,vcenter</align>
                 <multiline>yes</multiline>
+                <template>%VIDEOWIDTH%x%VIDEOHEIGHT%@%VIDEOFRAMERATE%fps</template>
             </textarea>
 
-            <textarea name="vidcodec" from="cpuload">
-                <position>5,100</position>
-                <value>Codec/Dec</value>
+            <textarea name="vidcodec" from="video">
+                <position>5,80</position>
+                <value>Codec/Dec :</value>
             </textarea>
-            <textarea name="videocodec" from="load">
-                <position>215,100</position>
-                <template>: %VIDEOCODEC% %VIDEODECODER%</template>
+            <textarea name="videocodec" from="videowidth">
+                <position>180,80</position>
+                <template>%VIDEOCODEC% %VIDEODECODER%</template>
             </textarea>
 
-            <textarea name="video" from="cpuload">
-                <position>5,5</position>
-                <value>Video</value>
+            <textarea name="cpuload" from="video">
+                <position>5,155</position>
+                <value>CPUs :</value>
             </textarea>
-            <textarea name="videowidth" from="load">
-                <position>215,5</position>
-                <template>: %VIDEOWIDTH%x%VIDEOHEIGHT%@%VIDEOFRAMERATE%fps</template>
+            <textarea name="load" from="videowidth">
+                <position>180,155</position>
+                <template>%1</template>
+            </textarea>
+
+            <textarea name="prim_label" from="video">
+                <position>5,230</position>
+                <value>Primaries :</value>
+            </textarea>
+            <textarea name="colorprimaries" from="videowidth">
+                <position>180,230</position>
+                <template>%COLORPRIMARIES% (TM: %TONEMAP%)</template>
+            </textarea>
+
+            <textarea name="hdrluma_label" from="video">
+                <position>5,305</position>
+                <value>Master Luma :</value>
+            </textarea>
+            <textarea name="hdrluma" from="videowidth">
+                <position>180,305</position>
+                <template>%1</template>
             </textarea>
         </group>
 
         <group name="group4">
-            <area>1420,60,-5,250</area>
+            <area>1365,60,-5,380</area>
 
             <textarea name="audio">
                 <font>small</font>
-                <area>5,5,200,90</area>
+                <area>5,5,165,68</area>
                 <align>right,vcenter</align>
-                <value>Audio</value>
+                <multiline>yes</multiline>
+                <value>Audio :</value>
             </textarea>
             <textarea name="audiocodec">
                 <font>data</font>
-                <area>215,5,300,90</area>
+                <area>180,5,265,68</area>
                 <align>left,vcenter</align>
-                <template>: %1</template>
+                <multiline>yes</multiline>
+                <template>%1</template>
             </textarea>
             <textarea name="channels" from="audio">
-                <position>5,100</position>
-                <value>Channels</value>
+                <position>5,80</position>
+                <value>Channels :</value>
             </textarea>
             <textarea name="audiochannels" from="audiocodec">
-                <position>215,100</position>
+                <position>180,80</position>
             </textarea>
             <textarea name="audiorate" from="audio">
-                <position>5,195</position>
-                <value>Sample rate</value>
+                <position>5,155</position>
+                <value>Sample rate :</value>
             </textarea>
             <textarea name="samplerate" from="audiocodec">
-                <position>215,195</position>
+                <position>180,155</position>
+            </textarea>
+            <textarea name="hdrcll_label" from="audio">
+                <position>5,230</position>
+                <value>MaxCLL/FALL :</value>
+            </textarea>
+            <textarea name="hdrcll" from="audiocodec">
+                <position>180,230</position>
+            </textarea>
+            <textarea name="dispfps_label" from="audio">
+                <position>5,305</position>
+                <value>Display :</value>
+            </textarea>
+            <textarea name="displayfps" from="audiocodec">
+                <position>180,305</position>
+            </textarea>
+        </group>
+
+        <group name="group4">
+            <area>1375,60,-5,380</area>
+
+            <textarea name="audio">
+                <font>small</font>
+                <area>5,5,145,68</area>
+                <align>right,vcenter</align>
+                <multiline>yes</multiline>
+                <value>Audio :</value>
+            </textarea>
+            <textarea name="audiocodec">
+                <font>data</font>
+                <area>160,5,275,68</area>
+                <align>left,vcenter</align>
+                <multiline>yes</multiline>
+                <template>%1</template>
+            </textarea>
+            <textarea name="channels" from="audio">
+                <position>5,80</position>
+                <value>Channels :</value>
+            </textarea>
+            <textarea name="audiochannels" from="audiocodec">
+                <position>160,80</position>
+            </textarea>
+            <textarea name="audiorate" from="audio">
+                <position>5,155</position>
+                <value>Sample rate :</value>
+            </textarea>
+            <textarea name="samplerate" from="audiocodec">
+                <position>160,155</position>
+            </textarea>
+            <textarea name="hdrcll_label" from="audio">
+                <position>5,230</position>
+                <value>MaxCLL/FALL :</value>
+            </textarea>
+            <textarea name="hdrcll" from="audiocodec">
+                <position>160,230</position>
+            </textarea>
+            <textarea name="dispfps_label" from="audio">
+                <position>5,305</position>
+                <value>Display :</value>
+            </textarea>
+            <textarea name="displayfps" from="audiocodec">
+                <position>160,305</position>
             </textarea>
         </group>
     </window>
@@ -660,6 +773,11 @@
             <state name="UHD_4k_P" from="SD">
                 <imagetype name="image">
                     <filename>Images/icons/4Kp.png</filename>
+                </imagetype>
+            </state>
+            <state name="UHD_4k_HDR" from="SD">
+                <imagetype name="image">
+                    <filename>Images/icons/4Khdr.png</filename>
                 </imagetype>
             </state>
         </statetype>
