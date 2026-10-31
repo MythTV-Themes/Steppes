@@ -6,33 +6,8 @@
     <buttonlist name="scheduleList" from="episodeList">
         <statetype name="buttonitem">
             <state name="inactive">
-                <textarea name="card" depends="!inputname">
-                    <area>0,6,195,45</area>
-                    <font>mysmallgrey</font>
-                    <font state="running">mysmallgreen</font>
-                    <font state="disabled">mysmallgrey</font>
-                    <font state="error">mysmallred</font>
-                    <font state="normal">mysmallblue</font>
-                    <font state="warning">mysmallorange</font>
-                    <align>hcenter</align>
-                    <template>(%1)</template>
-                </textarea>
-                <textarea name="inputname">
-                    <area>0,6,195,45</area>
-                    <font>mysmallgrey</font>
-                    <font state="running">mysmallgreen</font>
-                    <font state="disabled">mysmallgrey</font>
-                    <font state="error">mysmallred</font>
-                    <font state="normal">mysmallblue</font>
-                    <font state="warning">mysmallorange</font>
-                    <align>hcenter</align>
-                    <template>(%1)</template>
-                </textarea>
-
                 <textarea name="titlesubtitle">
-                    <area>130,100%-40,-5,42</area>
-                    <align>left</align>
-                    <font>mymedium</font>
+                    <area>130,100%-52,-170,43</area>
                 </textarea>
 
                 <textarea name="filesize_str">
@@ -41,6 +16,7 @@
             </state>
 
             <state name="selectedinactive">
+                <area>0,0,100%,340</area>
                 <textarea name="rectypestatus">
                     <area>30,100%-40,50%-10,35</area>
                     <align>left,bottom</align>
@@ -51,29 +27,6 @@
                     <font state="normal">myverysmallblue</font>
                     <font state="warning">myverysmallorange</font>
                 </textarea>
-                <textarea name="card" depends="!inputname">
-                    <area>0,6,195,45</area>
-                    <font>mysmallgrey</font>
-                    <font state="running">mysmallgreen</font>
-                    <font state="disabled">mysmallgrey</font>
-                    <font state="error">mysmallred</font>
-                    <font state="normal">mysmallblue</font>
-                    <font state="warning">mysmallorange</font>
-                    <align>hcenter</align>
-                    <template>(%1)</template>
-                </textarea>
-
-                <textarea name="inputname">
-                    <area>0,6,195,45</area>
-                    <font>mysmallgrey</font>
-                    <font state="running">mysmallgreen</font>
-                    <font state="disabled">mysmallgrey</font>
-                    <font state="error">mysmallred</font>
-                    <font state="normal">mysmallblue</font>
-                    <font state="warning">mysmallorange</font>
-                    <align>hcenter</align>
-                    <template>(%1)</template>
-                </textarea>
 
                 <textarea name="filesize_str">
                     <area>0,0,0,0</area>
@@ -82,19 +35,24 @@
 
             <state name="active" from="inactive">
                 <area>0,0,100%,85</area>
+<!--
                 <group name="progstats" from="programStatsActive">
                     <area>175,4,100%,42</area>
                 </group>
+-->
             </state>
 
             <state name="selectedactive" from="selectedinactive">
+<!--
                 <area>0,0,100%,340</area>
-
+-->
                 <statetype name="status" from="itemsSelectedState" />
 
+<!--
                 <group name="progstats" from="programStatsActive">
                     <area>175,4,100%,42</area>
                 </group>
+-->
             </state>
 
         </statetype>
@@ -124,6 +82,14 @@
                 <area>0,0,100%,100%</area>
 
                 <state name="inactive">
+
+                    <area>0,0,100%,85</area>
+                    <textarea name="card">
+                        <area>0,0,0,0</area>
+                    </textarea>
+                    <textarea name="inputname">
+                        <area>0,0,0,0</area>
+                    </textarea>
 
                     <textarea name="recpriority">
                         <area>5,10,100,45</area>
@@ -176,7 +142,7 @@
                         </textarea>
                     </group>
 
-                    <group name="progstats" from="programStatsInactive">
+                    <group name="progstats" from="programStats">
                         <area>950,4,100%,45</area>
 
                         <textarea name="lastrecorded">
@@ -207,6 +173,10 @@
                         <area>0,0,0,0</area>
                     </textarea>
 
+                    <textarea name="seasonepisode">
+                        <area>0,0,0,0</area>
+                    </textarea>
+
                     <textarea name="filesize_str">
                         <area>0,0,0,0</area>
                     </textarea>
@@ -214,7 +184,7 @@
 
                 <state name="active" from="inactive">
                     <area>0,0,100%,100</area>
-                    <group name="progstats" from="programStatsActive">
+                    <group name="progstats" from="programStats">
                         <area>910,4,100%,45</area>
 
                         <textarea name="timedate">
@@ -322,7 +292,7 @@
                 <state name="selectedactive" from="selectedinactive">
                     <statetype name="status" from="itemsSelectedState" />
 
-                    <group name="progstats" from="programStatsActive">
+                    <group name="progstats" from="programStats">
                         <area>910,4,100%,45</area>
 
                         <textarea name="timedate">

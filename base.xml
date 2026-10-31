@@ -86,6 +86,17 @@
         <weight>1</weight>
     </fontdef>
 
+    <!-- Tiny -->
+    <fontdef name="mytiny" from="mysmall">
+        <color>#BBBBBB</color>
+        <pixelsize>24</pixelsize>
+    </fontdef>
+
+    <fontdef name="mytinybold" from="mysmallbold">
+        <color>#BBBBBB</color>
+        <pixelsize>24</pixelsize>
+    </fontdef>
+
     <!-- Very small -->
     <fontdef name="myverysmall" from="mysmall">
         <pixelsize>28</pixelsize>
@@ -105,6 +116,18 @@
 
     <fontdef name="myverysmallnarrowlight" from="mysmallnarrowlight">
         <pixelsize>28</pixelsize>
+    </fontdef>
+
+    <fontdef name="mysverymallnarrowgreen" from="myverysmallnarrow">
+        <color>#33bf33</color>
+    </fontdef>
+
+    <fontdef name="myverysmallnarroworange" from="mysmallnarrow">
+        <color>#ff9147</color>
+    </fontdef>
+
+    <fontdef name="myverysmallnarrowred" from="mysmallnarrow">
+        <color>#E43E3E</color>
     </fontdef>
 
     <!-- Medium -->
@@ -2006,7 +2029,7 @@
 
     </buttonlist>
 
-    <buttonlist name="groupsList">
+    <buttonlist name="groupsListBase">
         <arrange>stack</arrange>
         <align>bottom,left</align>
         <area>30,15,480,767</area>
@@ -2098,6 +2121,11 @@
 
         </statetype>
 
+        <searchposition>520,100</searchposition>
+
+    </buttonlist>
+
+    <buttonlist name="groupsList" from="groupsListBase">
         <statetype name="upscrollarrow">
             <position>100%-45,100%-110</position>
             <showempty>yes</showempty>
@@ -2116,16 +2144,33 @@
                 </imagetype>
             </state>
         </statetype>
+    </buttonlist>
 
-        <searchposition>520,100</searchposition>
+    <buttonlist name="groupsAlphabetList" from="groupsListBase">
+        <area>30,15,135,767</area>
+        <buttonarea>15,0,-30,100%</buttonarea>
+        <align>vcenter,left</align>
 
+        <statetype name="buttonitem">
+            <state name="inactive">
+                <area>0,0,0,0</area>
+            </state>
+            <state name="selectedinactive">
+                <area>0,0,0,0</area>
+            </state>
+
+        </statetype>
+
+        <statetype name="upscrollarrow">
+            <area>0,0,0,0</area>
+        </statetype>
+        <statetype name="downscrollarrow">
+            <area>0,0,0,0</area>
+        </statetype>
     </buttonlist>
 
     <group name="guideprogdetails">
-<!--
-        <area>40,35,460,970</area>
--->
-        <area>25,25,500,980</area>
+        <area>25,25,480,970</area>
 
         <group name="wheregroup" from="baseMsgGroup">
             <area>0,0,100%,126</area>
@@ -2133,7 +2178,7 @@
                 <line color="#00FFFF" alpha="160" width="2" />
             </shape>
             <textarea name="channel" from="msgText">
-                <area>10,5,-10,50</area>
+                <area>10,2,-10,50</area>
                 <font>mysmallnarrow</font>
             </textarea>
 
@@ -2220,9 +2265,9 @@
                 <area>9,0,-9,100%</area>
                 <minsize shrink="short">100%,60</minsize>
                 <type>roundbox</type>
+                <cornerradius>10</cornerradius>
                 <line color="#00FFFF" width="2" alpha="160" />
                 <fill color="#000000" alpha="180" />
-                <cornerradius>10</cornerradius>
             </shape>
         </state>
         <state name="normal" from="default" />
@@ -2501,20 +2546,43 @@
                     </state>
                 </statetype>
 
+                <textarea name="card" depends="!inputname">
+                    <area>0,6,195,45</area>
+                    <font>myverysmallgrey</font>
+                    <font state="running">myverysmallgreen</font>
+                    <font state="disabled">myverysmallgrey</font>
+                    <font state="error">myverysmallred</font>
+                    <font state="normal">myverysmallblue</font>
+                    <font state="warning">myverysmallorange</font>
+                    <align>hcenter</align>
+                    <template>(%1)</template>
+                </textarea>
+                <textarea name="inputname">
+                    <area>0,6,195,45</area>
+                    <font>myverysmallgrey</font>
+                    <font state="running">myverysmallgreen</font>
+                    <font state="disabled">myverysmallgrey</font>
+                    <font state="error">myverysmallred</font>
+                    <font state="normal">myverysmallblue</font>
+                    <font state="warning">myverysmallorange</font>
+                    <align>hcenter</align>
+                    <template>(%1)</template>
+                </textarea>
+
                 <group name="progstats" from="programStats">
                     <area>175,0,100%,42</area>
                 </group>
 
                 <textarea name="titlesubtitlefull" depends="titlesubtitlefull">
-                    <area>130,100%-50,-170,41</area>
-                    <align>left</align>
+                    <area>130,100%-52,-170,43</area>
+                    <align>left,bottom</align>
                     <font>mymediumlight</font>
                     <template>%SUBTITLE%%[font]myverysmallsub[/font]  [Part |PARTNUMBER|]%</template>
                 </textarea>
 
                 <textarea name="titlesubtitle" depends="!titlesubtitlefull">
-                    <area>130,100%-50,-170,41</area>
-                    <align>left</align>
+                    <area>130,100%-52,-170,43</area>
+                    <align>left,bottom</align>
                     <font>mymedium</font>
                     <template>%TITLE%% - [font]mymediumlight[/font]|SUBTITLE%%[font]myverysmallsub[/font]  [Part |PARTNUMBER|]%</template>
                 </textarea>
@@ -2526,9 +2594,9 @@
                 </textarea>
 
                 <textarea name="seasonepisode">
-                    <area>15,100%-50,115,41</area>
-                    <!-- leading = pixels: 34 - 28 * 1.5 -->
-                    <extraleading>9</extraleading>
+                    <area>15,100%-52,115,45</area>
+                    <!-- leading = pixels: 34 - 28 * 2 -->
+                    <extraleading>12</extraleading>
                     <font>myverysmalllabel</font>
                     <align>hcenter</align>
                 </textarea>
@@ -2609,18 +2677,6 @@
                     <font>myverysmallsub</font>
                     <template>%Part |PARTNUMBER| of %%PARTTOTAL%</template>
                 </textarea>
-
-                <textarea name="inputname">
-                    <area>975,100%-36,200,34</area>
-                    <align>center</align>
-                    <font state="running">myverysmallgreen</font>
-                    <font state="error">myverysmallred</font>
-                    <font state="disabled">mynull</font>
-                    <font state="normal">mynull</font>
-                    <font state="warning">myverysmallorange</font>
-                    <align>hcenter</align>
-                </textarea>
-
             </state>
 
             <state name="selectedactive" from="selectedinactive">

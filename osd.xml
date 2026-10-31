@@ -251,14 +251,14 @@
 
             <textarea name="audio">
                 <font>small</font>
-                <area>5,5,145,68</area>
+                <area>5,5,170,68</area>
                 <align>right,vcenter</align>
                 <multiline>yes</multiline>
                 <value>Audio :</value>
             </textarea>
             <textarea name="audiocodec">
                 <font>data</font>
-                <area>160,5,275,68</area>
+                <area>180,5,275,68</area>
                 <align>left,vcenter</align>
                 <multiline>yes</multiline>
                 <template>%1</template>
@@ -268,28 +268,28 @@
                 <value>Channels :</value>
             </textarea>
             <textarea name="audiochannels" from="audiocodec">
-                <position>160,80</position>
+                <position>180,80</position>
             </textarea>
             <textarea name="audiorate" from="audio">
                 <position>5,155</position>
                 <value>Sample rate :</value>
             </textarea>
             <textarea name="samplerate" from="audiocodec">
-                <position>160,155</position>
+                <position>180,155</position>
             </textarea>
             <textarea name="hdrcll_label" from="audio">
                 <position>5,230</position>
                 <value>MaxCLL/FALL :</value>
             </textarea>
             <textarea name="hdrcll" from="audiocodec">
-                <position>160,230</position>
+                <position>180,230</position>
             </textarea>
             <textarea name="dispfps_label" from="audio">
                 <position>5,305</position>
                 <value>Display :</value>
             </textarea>
             <textarea name="displayfps" from="audiocodec">
-                <position>160,305</position>
+                <position>180,305</position>
             </textarea>
         </group>
     </window>
@@ -554,7 +554,7 @@
         <statetype name="tvstate">
             <area>0,0,100%,100%</area>
             <state name="WatchingLiveTV">
-                <area>100%-220,50,100%,62</area>
+                <area>100%-220,50,100%,63</area>
                 <imagetype name="image">
                     <area>0,0,100%,100%</area>
                     <filename>Images/icons/LiveTV.png</filename>
@@ -760,9 +760,19 @@
                     <filename>Images/icons/1080i.png</filename>
                 </imagetype>
             </state>
+            <state name="HD_1080_I_HDR" from="SD">
+                <imagetype name="image">
+                    <filename>Images/icons/1080iHDR.png</filename>
+                </imagetype>
+            </state>
             <state name="HD_1080_P" from="SD">
                 <imagetype name="image">
                     <filename>Images/icons/1080p.png</filename>
+                </imagetype>
+            </state>
+            <state name="HD_1080_P_HDR" from="SD">
+                <imagetype name="image">
+                    <filename>Images/icons/1080pHDR.png</filename>
                 </imagetype>
             </state>
             <state name="UHD_4k_I" from="SD">
@@ -770,14 +780,19 @@
                     <filename>Images/icons/4Ki.png</filename>
                 </imagetype>
             </state>
+            <state name="UHD_4k_I_HDR" from="SD">
+                <imagetype name="image">
+                    <filename>Images/icons/4KiHDR.png</filename>
+                </imagetype>
+            </state>
             <state name="UHD_4k_P" from="SD">
                 <imagetype name="image">
                     <filename>Images/icons/4Kp.png</filename>
                 </imagetype>
             </state>
-            <state name="UHD_4k_HDR" from="SD">
+            <state name="UHD_4k_P_HDR" from="SD">
                 <imagetype name="image">
-                    <filename>Images/icons/4Khdr.png</filename>
+                    <filename>Images/icons/4KpHDR.png</filename>
                 </imagetype>
             </state>
         </statetype>

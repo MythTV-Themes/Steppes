@@ -28,28 +28,7 @@
 
         <buttonlist name="recgroups" from="headingList" />
 
-        <buttonlist name="groupsAlphabet" from="groupsList">
-            <area>30,15,135,767</area>
-            <buttonarea>15,0,-30,100%</buttonarea>
-            <align>vcenter,left</align>
-
-            <statetype name="buttonitem">
-                <state name="inactive">
-                    <area>0,0,0,0</area>
-                </state>
-                <state name="selectedinactive">
-                    <area>0,0,0,0</area>
-                </state>
-
-            </statetype>
-
-            <statetype name="upscrollarrow">
-                <area>0,0,0,0</area>
-            </statetype>
-            <statetype name="downscrollarrow">
-                <area>0,0,0,0</area>
-            </statetype>
-        </buttonlist>
+        <buttonlist name="groupsAlphabet" from="groupsAlphabetList" />
 
         <buttonlist name="groups" from="groupsList" shadow="groupsAlphabet">
             <align>bottom,left</align>
@@ -142,13 +121,19 @@
                             </imagetype>
                         </state>
                     </statetype>
+
+                    <area>0,0,100%,85</area>
+                    <textarea name="card">
+                        <area>0,0,0,0</area>
+                    </textarea>
+                    <textarea name="inputname">
+                        <area>0,0,0,0</area>
+                    </textarea>
+
                 </state>
 
                 <state name="active" from="inactive">
                     <area>0,0,100%,85</area>
-                    <group name="progstats" from="programStatsActive">
-                        <area>175,4,100%,42</area>
-                    </group>
                 </state>
 
                 <state name="selectedinactive">
@@ -158,12 +143,8 @@
                          <state name="disabled" from="error" />
                     </statetype>
 
-                    <group name="progstats" from="programStatsInactive">
-                        <area>175,4,100%,42</area>
-                    </group>
-
                     <shape name="stateshape">
-                        <area>40,100%-43,554,37</area>
+                        <area>40,100%-43,526,37</area>
                         <type>roundbox</type>
                         <fill color="#000000" alpha="96" />
                         <line color="#000000" alpha="255" width="1" />
@@ -346,93 +327,35 @@
                         </state>
                     </statetype>
 
-                    <statetype name="videoprops">
-                        <state name="widescreen">
+                    <group name="videogroup">
+                        <area>470,100%-48,230,100%-4</area>
+                        <minsize>20,100%</minsize>
+                        <shape name="videoshape">
                             <area>0,0,100%,100%</area>
-                            <imagetype name="widescreen">
-                                <area>470,100%-39,56,28</area>
-                                <filename>Images/icons/wide.png</filename>
-                            </imagetype>
-                        </state>
-                        <state name="hdtv">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="hdtv">
-                                <area>470,100%-39,56,28</area>
-                                <filename>Images/icons/HD-small.png</filename>
-                            </imagetype>
-                        </state>
-                        <state name="hd720">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="hd720">
-                                <area>470,100%-39,56,28</area>
-                                <filename>Images/icons/720p-small.png</filename>
-                            </imagetype>
-                        </state>
-                        <state name="hd1080i">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="hd1080i">
-                                <area>470,100%-39,56,28</area>
-                                <filename>Images/icons/1080i-small.png</filename>
-                            </imagetype>
-                        </state>
-                        <state name="hd1080p">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="hd1080p">
-                                <area>470,100%-39,56,28</area>
-                                <filename>Images/icons/1080p-small.png</filename>
-                            </imagetype>
-                        </state>
-                        <state name="uhd4ki">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="4Ki">
-                                <area>470,100%-39,56,28</area>
-                                <filename>Images/icons/4Ki-small.png</filename>
-                            </imagetype>
-                        </state>
-                        <state name="uhd4kp">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="4Kp">
-                                <area>470,100%-39,56,28</area>
-                                <filename>Images/icons/4Kp-small.png</filename>
-                            </imagetype>
-                        </state>
-                    </statetype>
+                            <minsize>20,100%</minsize>
+                            <type>roundbox</type>
+                            <cornerradius>20</cornerradius>
+                            <fill color="#00FFFF" alpha="8" />
+                            <line color="#000000" alpha="255" width="1" />
+                        </shape>
 
-                    <statetype name="codecprops">
-                        <state name="mpeg2">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="stereo">
-                                <area>530,100%-39,56,28</area>
-                                <filename>Images/icons/MPEG2-small.png</filename>
-                            </imagetype>
-                        </state>
-                        <state name="avc">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="surround">
-                                <area>530,100%-39,56,28</area>
-                                <filename>Images/icons/AVC-small.png</filename>
-                            </imagetype>
-                        </state>
-                        <state name="hevc">
-                            <area>0,0,100%,100%</area>
-                            <imagetype name="dolby">
-                                <area>530,100%-39,56,28</area>
-                                <filename>Images/icons/HEVC-small.png</filename>
-                            </imagetype>
-                        </state>
-                    </statetype>
+                        <textarea name="colorspace">
+                            <area>12,2,-12,-2</area>
+                            <minsize>20,100%</minsize>
+                            <align>vcenter</align>
+                            <font>mytinybold</font>
+                            <cutdown>no</cutdown>
+                            <template>%VIDSIZE% %COLORSPACE% %VIDEOCODEC%</template>
+                        </textarea>
+                    </group>
 
                 </state>
-
                 <state name="selectedactive" from="selectedinactive">
                     <area>0,0,100%,340</area>
                     <statetype name="status" from="itemsSelectedState">
                          <state name="disabled" from="error" />
                     </statetype>
 
-                    <group name="progstats" from="programStatsActive">
-                        <area>175,4,100%,42</area>
-                    </group>
                 </state>
             </statetype>
         </buttonlist>

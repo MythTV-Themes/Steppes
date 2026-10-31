@@ -404,7 +404,28 @@
         </group>
 
         <buttonlist name="schedules" from="scheduleList" />
-        <buttonlist name="groups" from="groupsList" />
+        <buttonlist name="groups" from="groupsList">
+<!--
+            <statetype name="upscrollarrow">
+                <position>100%-45,100%-110</position>
+                <showempty>yes</showempty>
+                <state type="full">
+                    <imagetype name="upon">
+                        <filename>Images/uparrow-on.png</filename>
+                    </imagetype>
+                </state>
+            </statetype>
+            <statetype name="downscrollarrow">
+                <position>100%-45,100%-80</position>
+                <showempty>yes</showempty>
+                <state type="full">
+                    <imagetype name="dnon">
+                        <filename>Images/downarrow-on.png</filename>
+                    </imagetype>
+                </state>
+            </statetype>
+-->
+        </buttonlist>
     </window>
 
     <!-- Home -> Setup -> Video -> Recording Priorities
@@ -918,11 +939,36 @@
             </textarea>
         </group>
 
-        <buttonlist name="alphabet" from="headingList" />
+        <buttonlist name="alphabet" from="groupsAlphabetList" />
 
-        <buttonlist name="shows" from="groupsList">
-            <scrollstyle>free</scrollstyle>
-            <wrapstyle>selection</wrapstyle>
+        <buttonlist name="shows" from="groupsList" shadow="alphabet">
+            <align>bottom,left</align>
+            <shadowalign>vcenter,left</shadowalign>
+
+            <statetype name="buttonitem">
+                <area>0,0,100%,100%</area>
+
+                <state name="shadow" from="inactive">
+                    <area>75,0,-20,85</area>
+                </state>
+                <state name="selectedshadow" from="selectedinactive">
+                    <area>85,0,100%,85</area>
+                </state>
+
+                <state name="inactive">
+                    <!-- Make inactive buttons disappear -->
+                    <area>0,0,0,0</area>
+
+                    <shape name="groupBorder">
+                        <area>0,0,0,0</area>
+                    </shape>
+
+                    <textarea name="buttontext">
+                        <area>0,0,0,0</area>
+                    </textarea>
+                </state>
+
+            </statetype>
         </buttonlist>
 
         <buttonlist name="times" from="scheduleList" />
