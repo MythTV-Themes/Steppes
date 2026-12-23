@@ -405,26 +405,6 @@
 
         <buttonlist name="schedules" from="scheduleList" />
         <buttonlist name="groups" from="groupsList">
-<!--
-            <statetype name="upscrollarrow">
-                <position>100%-45,100%-110</position>
-                <showempty>yes</showempty>
-                <state type="full">
-                    <imagetype name="upon">
-                        <filename>Images/uparrow-on.png</filename>
-                    </imagetype>
-                </state>
-            </statetype>
-            <statetype name="downscrollarrow">
-                <position>100%-45,100%-80</position>
-                <showempty>yes</showempty>
-                <state type="full">
-                    <imagetype name="dnon">
-                        <filename>Images/downarrow-on.png</filename>
-                    </imagetype>
-                </state>
-            </statetype>
--->
         </buttonlist>
     </window>
 

@@ -29,59 +29,59 @@
 -->
 
     <!-- Invisible -->
-    <fontdef name="mynull" face="CartoGothic Std">
+    <fontdef name="mynull" face="Titillium">
         <color>#000000</color>
         <pixelsize>1</pixelsize>
     </fontdef>
 
     <!--  Sans  -->
     <!-- Small -->
-    <fontdef name="mysmall" face="CartoGothic Std">
+    <fontdef name="mysmall" face="Titillium">
         <color>#F0F0FF</color>
-        <pixelsize>31</pixelsize>
+        <pixelsize>29</pixelsize>
     </fontdef>
 
-    <fontdef name="mysmallbold" face="CartoGothic Std">
+    <fontdef name="mysmallbold" face="Titillium">
         <color>#EEDDFF</color>
-        <pixelsize>31</pixelsize>
-        <weight>bold</weight>
+        <pixelsize>29</pixelsize>
+        <weight>demibold</weight>
     </fontdef>
 
     <fontdef name="mysmallsemibold" face="Titillium">
         <color>#F0F0FF</color>
-        <pixelsize>31</pixelsize>
+        <pixelsize>29</pixelsize>
         <weight>4</weight>
     </fontdef>
 
     <fontdef name="mysmallnarrow" face="Titillium">
         <color>#F0F0FF</color>
-        <pixelsize>31</pixelsize>
+        <pixelsize>29</pixelsize>
         <stretch>4</stretch>
     </fontdef>
 
     <fontdef name="mysmallnarrowbold" face="Titillium">
         <color>#F0F0FF</color>
-        <pixelsize>31</pixelsize>
+        <pixelsize>29</pixelsize>
         <stretch>4</stretch>
         <weight>4</weight>
     </fontdef>
 
     <fontdef name="mysmallnarrowsemibold" face="Titillium">
         <color>#F0F0FF</color>
-        <pixelsize>31</pixelsize>
+        <pixelsize>29</pixelsize>
         <stretch>4</stretch>
         <weight>4</weight>
     </fontdef>
 
     <fontdef name="mysmalllight" face="Titillium">
         <color>#F0F0FF</color>
-        <pixelsize>31</pixelsize>
+        <pixelsize>29</pixelsize>
         <weight>2</weight>
     </fontdef>
 
     <fontdef name="mysmallnarrowlight" face="Titillium">
         <color>#F0F0FF</color>
-        <pixelsize>31</pixelsize>
+        <pixelsize>29</pixelsize>
         <stretch>4</stretch>
         <weight>1</weight>
     </fontdef>
@@ -89,33 +89,33 @@
     <!-- Tiny -->
     <fontdef name="mytiny" from="mysmall">
         <color>#BBBBBB</color>
-        <pixelsize>24</pixelsize>
+        <pixelsize>22</pixelsize>
     </fontdef>
 
     <fontdef name="mytinybold" from="mysmallbold">
         <color>#BBBBBB</color>
-        <pixelsize>24</pixelsize>
+        <pixelsize>22</pixelsize>
     </fontdef>
 
     <!-- Very small -->
     <fontdef name="myverysmall" from="mysmall">
-        <pixelsize>28</pixelsize>
+        <pixelsize>24</pixelsize>
     </fontdef>
 
     <fontdef name="myverysmallbold" from="mysmallbold">
-        <pixelsize>28</pixelsize>
+        <pixelsize>24</pixelsize>
     </fontdef>
 
     <fontdef name="myverysmallnarrow" from="mysmallnarrow">
-        <pixelsize>28</pixelsize>
+        <pixelsize>24</pixelsize>
     </fontdef>
 
     <fontdef name="myverysmallnarrowbold" from="mysmallnarrowbold">
-        <pixelsize>28</pixelsize>
+        <pixelsize>24</pixelsize>
     </fontdef>
 
     <fontdef name="myverysmallnarrowlight" from="mysmallnarrowlight">
-        <pixelsize>28</pixelsize>
+        <pixelsize>24</pixelsize>
     </fontdef>
 
     <fontdef name="mysverymallnarrowgreen" from="myverysmallnarrow">
@@ -133,46 +133,46 @@
     <!-- Medium -->
     <fontdef name="mymedium" from="mysmall">
         <color>#EEDDFF</color>
-        <pixelsize>34</pixelsize>
+        <pixelsize>30</pixelsize>
     </fontdef>
 
     <fontdef name="mymediumbold" from="mysmallbold">
         <color>#EEDDFF</color>
-        <pixelsize>34</pixelsize>
+        <pixelsize>30</pixelsize>
     </fontdef>
 
     <fontdef name="mymediumsemibold" from="mysmallsemibold">
-        <pixelsize>34</pixelsize>
+        <pixelsize>30</pixelsize>
     </fontdef>
 
     <fontdef name="mymediumlight" from="mysmalllight">
-        <pixelsize>34</pixelsize>
+        <pixelsize>30</pixelsize>
     </fontdef>
 
     <fontdef name="mymediumnarrow" from="mysmallnarrow">
-        <pixelsize>34</pixelsize>
+        <pixelsize>30</pixelsize>
     </fontdef>
 
     <fontdef name="mymediumnarrowbold" from="mysmallnarrowbold">
-        <pixelsize>34</pixelsize>
+        <pixelsize>30</pixelsize>
     </fontdef>
 
     <fontdef name="mymediumnarrowlight" from="mysmallnarrowlight">
-        <pixelsize>34</pixelsize>
+        <pixelsize>30</pixelsize>
     </fontdef>
 
     <!-- Large -->
     <fontdef name="mylarge" from="mysmall">
-        <pixelsize>42</pixelsize>
+        <pixelsize>40</pixelsize>
     </fontdef>
 
     <fontdef name="mylargenarrow" from="mysmallnarrow">
-        <pixelsize>42</pixelsize>
+        <pixelsize>40</pixelsize>
     </fontdef>
 
     <fontdef name="mylargebold" from="mysmallbold">
         <color>#EEDDFF</color>
-        <pixelsize>42</pixelsize>
+        <pixelsize>40</pixelsize>
     </fontdef>
 
     <!-- Colors -->
@@ -351,14 +351,14 @@
 
     <fontdef name="mymediumlabel" from="mysmallsemibold">
         <color>#A0BFFF</color>
-        <pixelsize>34</pixelsize>
+        <pixelsize>30</pixelsize>
     </fontdef>
 
     <!-- Mono -->
     <!-- Small -->
     <fontdef name="mysmallmono" face="Ubuntu Mono">
         <color>#F0F0FF</color>
-        <pixelsize>31</pixelsize>
+        <pixelsize>29</pixelsize>
     </fontdef>
 
     <group name="baseDateHeading">
@@ -826,24 +826,6 @@
     <!-- Third check definition, because why make it easy on the themer? -->
     <statetype name="basebuttoncheck">
             <position>15,18</position>
-        <state type="off" />
-        <state type="half">
-            <imagetype name="checkhalf">
-                <filename>Images/check.png</filename>
-                <alpha>64</alpha>
-            </imagetype>
-        </state>
-        <state type="full">
-            <imagetype name="checkfull">
-                <filename>Images/check.png</filename>
-            </imagetype>
-        </state>
-        <state type="on" from="full" />
-    </statetype>
-
-    <!-- Used by mytharchive-ui -->
-    <statetype name="basebuttoncheck">
-        <position>15,18</position>
         <state type="off" />
         <state type="half">
             <imagetype name="checkhalf">
@@ -1947,7 +1929,7 @@
             <state name="active" from="inactive">
                 <group name="areagroup">
                     <shape name="recGroupShape">
-                        <line color="#B03090" alpha="200" width="2" />
+                        <line color="#B03090" alpha="255" width="2" />
                     </shape>
                 </group>
             </state>
@@ -1962,8 +1944,9 @@
                         <area>2,2,-2,-2</area>
                         <minsize>30,100%</minsize>
                         <type>roundbox</type>
-                        <line color="#00FFFF" alpha="250" width="4" />
-                        <fill color="#000000" alpha="180" />
+                        <cornerradius>15</cornerradius>
+                        <line color="#00FFFF" alpha="200" width="2" />
+                        <fill color="#000000" alpha="160" />
                     </shape>
 
                     <shape name="groupOutline">
@@ -1973,7 +1956,6 @@
                         <cornerradius>13</cornerradius>
                         <line color="#B03090" alpha="255" width="2" />
                     </shape>
-
                 </group>
                 <shape name="highlighttop">
                     <area>22,0,-22,4</area>
@@ -1990,22 +1972,13 @@
             </state>
 
             <state name="selectedactive" from="selectedinactive">
-<!--
-                <group name="areagroup">
-                    <shape name="recGroupShape">
-                        <line color="#ff9147" alpha="250" width="4" />
-                    </shape>
-                </group>
--->
-
                 <shape name="highlighttop">
-                    <fill color="#00FFFF" alpha="250" />
+                    <fill color="#00FFFF" alpha="255" />
                 </shape>
                 <shape name="highlightbottom">
-                    <fill color="#00FFFF" alpha="250" />
+                    <fill color="#00FFFF" alpha="255" />
                 </shape>
             </state>
-
         </statetype>
 
         <statetype name="upscrollarrow">
@@ -2026,7 +1999,6 @@
                 </imagetype>
             </state>
         </statetype>
-
     </buttonlist>
 
     <buttonlist name="groupsListBase">
@@ -2109,20 +2081,20 @@
                     <area>0,20,5,-20</area>
                     <minsize>100%,20</minsize>
                     <type>ellipse</type>
-                    <fill color="#00FFFF" alpha="190" />
+                    <fill color="#B03090" alpha="255" />
+                    <line color="#00FFFF" width="1" alpha="200" />
                 </shape>
                 <shape name="highlightright">
                     <area>100%-4,20,5,-20</area>
                     <minsize>100%,20</minsize>
                     <type>ellipse</type>
-                    <fill color="#00FFFF" alpha="180" />
+                    <fill color="#B03090" alpha="255" />
+                    <line color="#00FFFF" width="1" alpha="200" />
                 </shape>
             </state>
-
         </statetype>
 
         <searchposition>520,100</searchposition>
-
     </buttonlist>
 
     <buttonlist name="groupsList" from="groupsListBase">
@@ -2361,12 +2333,14 @@
             </shape>
             <shape name="highlightleft">
                 <area>0,15,7,-15</area>
+                <minsize shrink="short">100%,60</minsize>
                 <type>ellipse</type>
                 <fill color="#B03090" alpha="255" />
                 <line color="#00FFFF" width="1" alpha="255" />
             </shape>
             <shape name="highlightright">
                 <area>100%-6,15,7,-15</area>
+                <minsize shrink="short">100%,60</minsize>
                 <type>ellipse</type>
                 <fill color="#B03090" alpha="255" />
                 <line color="#00FFFF" width="1" alpha="255" />
@@ -2375,7 +2349,7 @@
         <state name="normal" from="default" />
         <state name="error" from="default">
             <shape name="statusborder">
-                <line color="#e43e3e" width="2" alpha="255"/>
+                <line color="#e43e3e" width="2" alpha="255" />
             </shape>
             <shape name="highlightleft">
                 <fill color="#e43e3e" alpha="255" />
@@ -2386,7 +2360,7 @@
         </state>
         <state name="warning" from="default">
             <shape name="statusborder">
-                <line color="#ff9147" width="2" alpha="255"/>
+                <line color="#ff9147" width="2" alpha="255" />
             </shape>
             <shape name="highlightleft">
                 <fill color="#ff9147" alpha="255" />
@@ -2408,7 +2382,7 @@
         </state>
         <state name="running" from="default">
             <shape name="statusborder">
-                <line color="#33bf33" width="1" alpha="255" />
+                <line color="#33bf33" width="2" alpha="255" />
             </shape>
             <shape name="highlightleft">
                 <fill color="#33bf33" alpha="255" />
@@ -2419,7 +2393,7 @@
         </state>
         <state name="marked" from="default">
             <shape name="statusborder">
-                <line color="#FFFF00" width="1" alpha="255" />
+                <line color="#FFFF00" width="2" alpha="255" />
             </shape>
             <shape name="highlightleft">
                 <fill color="#FFFF00" alpha="255" />
@@ -2469,7 +2443,7 @@
         </textarea>
     </group>
 
-    <buttonlist name="itemsList">
+<buttonlist name="itemsList">
         <arrange>stack</arrange>
         <align>bottom,left</align>
         <area>535,90,-30,-90</area>
@@ -2498,7 +2472,7 @@
                 <area>0,0,100%,85</area>
             </state>
 
-            <state name="selectedactive" from="selectedinactive" >
+            <state name="selectedactive" from="selectedinactive">
                 <area>0,0,100%,340</area>
                 <statetype name="status" from="itemsSelectedState" />
             </state>
@@ -2514,12 +2488,6 @@
                     <position>14,10</position>
                 </statetype>
 
-<!--
-                <shape name="checkbg" from="checkbackground"
-                       depends="recording_selector">
-                    <position>14,10</position>
-                </shape>
--->
                 <checkbox name="buttoncheck" from="basecheckbox"
                           depends="recording_selector">
                     <area>10,0,35,55</area>
@@ -2547,58 +2515,57 @@
                 </statetype>
 
                 <textarea name="card" depends="!inputname">
-                    <area>0,6,195,45</area>
+                    <area>3,1,195,43</area>
                     <font>myverysmallgrey</font>
                     <font state="running">myverysmallgreen</font>
                     <font state="disabled">myverysmallgrey</font>
                     <font state="error">myverysmallred</font>
                     <font state="normal">myverysmallblue</font>
                     <font state="warning">myverysmallorange</font>
-                    <align>hcenter</align>
+                    <align>center</align>
                     <template>(%1)</template>
                 </textarea>
                 <textarea name="inputname">
-                    <area>0,6,195,45</area>
+                    <area>3,1,195,43</area>
                     <font>myverysmallgrey</font>
                     <font state="running">myverysmallgreen</font>
                     <font state="disabled">myverysmallgrey</font>
                     <font state="error">myverysmallred</font>
                     <font state="normal">myverysmallblue</font>
                     <font state="warning">myverysmallorange</font>
-                    <align>hcenter</align>
+                    <align>center</align>
                     <template>(%1)</template>
                 </textarea>
 
                 <group name="progstats" from="programStats">
-                    <area>175,0,100%,42</area>
+                    <area>175,1,100%,43</area>
                 </group>
 
                 <textarea name="titlesubtitlefull" depends="titlesubtitlefull">
-                    <area>130,100%-52,-170,43</area>
-                    <align>left,bottom</align>
-                    <font>mymediumlight</font>
-                    <template>%SUBTITLE%%[font]myverysmallsub[/font]  [Part |PARTNUMBER|]%</template>
+                    <area>130,100%-46,-170,43</area>
+                    <align>left,vcenter</align>
+                    <font>mymedium</font>
+                    <template>%SUBTITLE%%[font]mymediumlight[/font]  [Part |PARTNUMBER|]%</template>
                 </textarea>
 
                 <textarea name="titlesubtitle" depends="!titlesubtitlefull">
-                    <area>130,100%-52,-170,43</area>
-                    <align>left,bottom</align>
+                    <area>130,100%-46,-170,43</area>
+                    <align>left,vcenter</align>
                     <font>mymedium</font>
                     <template>%TITLE%% - [font]mymediumlight[/font]|SUBTITLE%%[font]myverysmallsub[/font]  [Part |PARTNUMBER|]%</template>
                 </textarea>
 
                 <textarea name="filesize_str">
-                    <area>100%-155,100%-43,-15,35</area>
+                    <area>100%-155,100%-46,-15,43</area>
                     <font>myverysmalllabel</font>
-                    <align>right,bottom</align>
+                    <align>right,vcenter</align>
                 </textarea>
 
                 <textarea name="seasonepisode">
-                    <area>15,100%-52,115,45</area>
-                    <!-- leading = pixels: 34 - 28 * 2 -->
-                    <extraleading>12</extraleading>
+                    <area>15,100%-46,115,43</area>
                     <font>myverysmalllabel</font>
-                    <align>hcenter</align>
+                    <align>center</align>
+                    <cutdown>no</cutdown>
                 </textarea>
 
                 <textarea name="stars" from="seasonepisode"
@@ -2621,7 +2588,7 @@
                 </textarea>
 
                 <textarea name="title">
-                    <area>20,41,-15,51</area>
+                    <area>20,35,-15,51</area>
                     <align>left</align>
                     <font>mylargebold</font>
                     <cutdown>no</cutdown>
@@ -2643,9 +2610,6 @@
                     <font>mymediumlight</font>
                     <cutdown>no</cutdown>
                     <scroll direction="horizontal" returnrate="140" returndelay="4" />
-<!--
-                    <template>%SUBTITLE%%  #|PARTNUMBER|/%%PARTTOTAL%</template>
--->
                 </textarea>
 
                 <textarea name="description" depends="subtitle">
@@ -2655,7 +2619,7 @@
                     <multiline>yes</multiline>
                     <extraleading>-2</extraleading>
                     <scroll direction="vertical" rate="10" returnrate="70"
-                            startdelay="17" returndelay="17"/>
+                            startdelay="17" returndelay="17" />
                     <cutdown>no</cutdown>
                     <template>%|RATING| %%|(STARS|) %%DESCRIPTION%</template>
                 </textarea>
@@ -2666,7 +2630,7 @@
                     <multiline>yes</multiline>
                     <extraleading>-2</extraleading>
                     <scroll direction="vertical" rate="10" returnrate="70"
-                            startdelay="17" returndelay="17"/>
+                            startdelay="17" returndelay="17" />
                     <cutdown>no</cutdown>
                     <template>[font]myverysmalllabel[/font]%(|SEASONEPISODE|) %%|RATING| %%|(STARS|) %[font]mydesc[/font]%DESCRIPTION%</template>
                 </textarea>

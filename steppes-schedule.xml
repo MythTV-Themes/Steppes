@@ -6,10 +6,6 @@
     <buttonlist name="scheduleList" from="episodeList">
         <statetype name="buttonitem">
             <state name="inactive">
-                <textarea name="titlesubtitle">
-                    <area>130,100%-52,-170,43</area>
-                </textarea>
-
                 <textarea name="filesize_str">
                     <area>0,0,0,0</area>
                 </textarea>
