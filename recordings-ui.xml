@@ -328,7 +328,7 @@
                     </statetype>
 
                     <group name="videogroup">
-                        <area>470,100%-48,230,100%-4</area>
+                        <area>470,100%-48,300,100%-4</area>
                         <minsize>20,100%</minsize>
                         <shape name="videoshape">
                             <area>0,0,100%,100%</area>
@@ -345,7 +345,7 @@
                             <align>vcenter</align>
                             <font>mytinybold</font>
                             <cutdown>no</cutdown>
-                            <template>%VIDSIZE% %COLORSPACE% %VIDEOCODEC%</template>
+                            <template>%VIDSIZE% %COLORSPACE% %VIDEOCODEC% %AUDIOCODEC%</template>
                         </textarea>
                     </group>
 
